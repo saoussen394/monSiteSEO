@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Page d'accueil -->
+  <url>
+    <loc>https://www.monsite.com/index.html</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <!-- Hreflang pour versions multilingues -->
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.monsite.com/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.monsite.com/en/index.html"/>
+    <!-- Image associée -->
+    <image:image>
+      <image:loc>https://www.monsite.com/images/pc-gamer.jpg</image:loc>
+      <image:title>PC Gamer Tunisie</image:title>
+    </image:image>
+  </url>
+
+  <!-- Page produit -->
+  <url>
+    <loc>https://www.monsite.com/pc-gamer.html</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.monsite.com/pc-gamer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.monsite.com/en/pc-gamer.html"/>
+    <!-- Image produit -->
+    <image:image>
+      <image:loc>https://www.monsite.com/images/pc-asus.jpg</image:loc>
+      <image:title>PC Gamer Asus Tunisie</image:title>
+    </image:image>
+    <!-- Vidéo produit -->
+    <video:video>
+      <video:thumbnail_loc>https://www.monsite.com/images/video-thumb.jpg</video:thumbnail_loc>
+      <video:title>Présentation PC Gamer Asus</video:title>
+      <video:description>Découvrez les performances du PC Gamer Asus Tunisie.</video:description>
+      <video:content_loc>https://www.monsite.com/videos/pc-asus.mp4</video:content_loc>
+      <video:duration>120</video:duration>
+      <video:tag>PC Gamer</video:tag>
+      <video:tag>Asus</video:tag>
+    </video:video>
+  </url>
+
+  <!-- Page accessoires -->
+  <url>
+    <loc>https://www.monsite.com/accessoires.html</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.monsite.com/images/accessoires.jpg</image:loc>
+      <image:title>Accessoires PC Gamer Tunisie</image:title>
+    </image:image>
+  </url>
+
+  <!-- Page contact -->
+  <url>
+    <loc>https://www.monsite.com/contact.html</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
